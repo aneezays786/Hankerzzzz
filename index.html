@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HANKERZ gaming, tech and accessories store.">
+  <title>HANKERZ | Gaming & Tech Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline">WELCOME TO HANKERZ — YOUR TECH & GAMING DESTINATION</div>
+  <header class="header">
+    <a class="logo" href="#">HANKERZ<span>.</span></a>
+    <nav id="nav">
+      <a href="#home">Home</a><a href="#categories">Categories</a><a href="#products">Shop</a><a href="#deals">Deals</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Search">⌕</button>
+      <button class="icon-btn" id="wishOpen" aria-label="Wishlist">♡ <small id="wishCount">0</small></button>
+      <button class="cart-btn" id="cartOpen">Bag <b id="cartCount">0</b></button>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+    </div>
+  </header>
+  <section class="search-strip" id="searchStrip"><input id="searchInput" placeholder="Search products, brands and accessories..."><button id="searchGo">Search</button></section>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">LEVEL UP YOUR SETUP</p>
+        <h1>Gear up.<br><em>Play better.</em></h1>
+        <p class="hero-desc">Discover gaming essentials, everyday tech and accessories made for the way you play.</p>
+        <div class="hero-buttons"><a class="primary-btn" href="#products">Shop now <span>→</span></a><a class="text-btn" href="#categories">Explore categories</a></div>
+        <div class="hero-note"><span class="dot"></span> New arrivals are here</div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-circle"></div>
+        <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=1100&q=85" alt="Gaming setup">
+        <div class="floating-tag"><b>HANKERZ</b><small>TECH • GAMING • MORE</small></div>
+      </div>
+    </section>
+    <section class="benefits">
+      <div><span>✦</span><b>Curated tech</b><small>Products picked for you</small></div>
+      <div><span>↗</span><b>Great value</b><small>Everyday competitive prices</small></div>
+      <div><span>♡</span><b>Made for gamers</b><small>Gear up your setup</small></div>
+    </section>
+    <section class="section" id="categories">
+      <div class="section-head"><div><p class="eyebrow">FIND YOUR GEAR</p><h2>Shop by category</h2></div><a href="#products" class="view-link">View all products →</a></div>
+      <div class="category-grid">
+        <button class="category-card" data-category="Consoles"><img src="https://images.unsplash.com/photo-1605901309584-818e25960a8f?auto=format&fit=crop&w=600&q=80" alt=""><span>Consoles</span><small>Explore →</small></button>
+        <button class="category-card" data-category="Accessories"><img src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?auto=format&fit=crop&w=600&q=80" alt=""><span>Accessories</span><small>Explore →</small></button>
+        <button class="category-card" data-category="Audio"><img src="https://images.unsplash.com/photo-1505860125062-3ce932d0a2a8?auto=format&fit=crop&w=600&q=80" alt=""><span>Audio</span><small>Explore →</small></button>
+        <button class="category-card" data-category="Smart Tech"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80" alt=""><span>Smart tech</span><small>Explore →</small></button>
+      </div>
+    </section>
+    <section class="section products-section" id="products">
+      <div class="section-head"><div><p class="eyebrow">THE HANKERZ EDIT</p><h2>Popular picks</h2></div><div class="filters"><button class="filter active" data-filter="All">All</button><button class="filter" data-filter="Consoles">Consoles</button><button class="filter" data-filter="Accessories">Accessories</button><button class="filter" data-filter="Audio">Audio</button></div></div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+    <section class="deal-banner" id="deals"><div><p class="eyebrow">DON'T MISS OUT</p><h2>Your next favourite<br>piece of tech is here.</h2><p>Browse the latest additions to the HANKERZ collection.</p><a href="#products" class="primary-btn">Discover more →</a></div><div class="deal-shape">H<span>K</span></div></section>
+    <section class="newsletter"><p class="eyebrow">STAY IN THE LOOP</p><h2>Good gear. Fresh updates.</h2><p>Get updates about new arrivals and featured products.</p><form id="newsletterForm"><input type="email" placeholder="Your email address" required><button>Subscribe →</button></form><small id="newsletterMsg"></small></section>
+  </main>
+  <footer id="contact"><div class="footer-brand"><a class="logo" href="#">HANKERZ<span>.</span></a><p>Gaming, tech and accessories<br>for your everyday setup.</p></div><div><b>Explore</b><a href="#categories">Categories</a><a href="#products">Shop products</a><a href="#deals">Featured</a></div><div><b>Help</b><a href="#contact">Contact us</a><a href="#contact">Delivery information</a><a href="#contact">Returns</a></div><div><b>Get in touch</b><p>Have a question about an item?<br>Contact us to learn more.</p><a class="contact-link" href="mailto:hello@hankerz.com">hello@hankerz.com</a></div><div class="copyright">© 2026 HANKERZ. All rights reserved.</div></footer>
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="drawer"><div class="drawer-head"><h3 id="drawerTitle">Your bag</h3><button id="drawerClose">✕</button></div><div id="drawerItems"></div><div class="drawer-bottom" id="drawerBottom"></div></aside>
+  <script src="script.js"></script>
+</body>
+</html>
